@@ -33,5 +33,3 @@ jobs:
           token: ${{ secrets.METRICS_TOKEN }}
           base: header, activity, community, repositories
           config_timezone: Asia/Jakarta
-          plugin_languages: yes
-          plugin_languages_limit: 8
