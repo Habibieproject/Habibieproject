@@ -92,16 +92,20 @@ I am a seasoned **Mobile Developer** with **4+ years of experience** specializin
 ---
 
 ### 📊 GitHub Stats
+<p align="center">
+<img src="./metrics/github-stats.svg" alt="GitHub Stats" width="100%" />
+</p>
 
 ### 📊 GitHub Activity
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Habibieproject&theme=tokyonight&area=true" width="100%" />
+<img src="./metrics/github-activity.svg" alt="GitHub Activity" width="100%" />
 </p>
 
 ### 📈 Metrics
 <p align="center">
-  <img src="https://metrics.lecoq.io/Habibieproject?template=classic&base.header=0&base.activity=0&base.community=0&base.repositories=0&base.metadata=0&config.timezone=Asia%2FJakarta" alt="Habibie Metrics" />
+<img src="./metrics/github-metrics.svg" alt="Habibie Metrics" />
 </p>
+
 ---
 
 ### 🌐 Connect with Me
