@@ -14,18 +14,6 @@ jobs:
   github-metrics:
     runs-on: ubuntu-latest
     steps:
-      # 📊 GitHub Stats — bahasa yang paling sering dipakai
-      - name: GitHub Stats (languages)
-        uses: lowlighter/metrics@latest
-        with:
-          filename: metrics/github-stats.svg
-          token: ${{ secrets.METRICS_TOKEN }}
-          base: ""
-          config_timezone: Asia/Jakarta
-          plugin_languages: yes
-          plugin_languages_sections: most-used
-          plugin_languages_limit: 8
-
       # 📊 GitHub Activity — kalender kontribusi 1 tahun
       - name: GitHub Activity (contribution calendar)
         uses: lowlighter/metrics@latest
@@ -45,3 +33,5 @@ jobs:
           token: ${{ secrets.METRICS_TOKEN }}
           base: header, activity, community, repositories
           config_timezone: Asia/Jakarta
+          plugin_languages: yes
+          plugin_languages_limit: 8
