@@ -91,11 +91,6 @@ I am a seasoned **Mobile Developer** with **4+ years of experience** specializin
 
 ---
 
-### 📊 GitHub Stats
-<p align="center">
-<img src="./metrics/github-stats.svg" alt="GitHub Stats" width="100%" />
-</p>
-
 ### 📊 GitHub Activity
 <p align="center">
 <img src="./metrics/github-activity.svg" alt="GitHub Activity" width="100%" />
